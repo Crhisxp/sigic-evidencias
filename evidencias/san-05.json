@@ -1,0 +1,1026 @@
+[
+  {
+    "perfil": "previa-smoke",
+    "salida": 0,
+    "vu": 4,
+    "solicitudes": 27,
+    "rps": 3.9259206185120776,
+    "ventas": 10,
+    "reservas": 4,
+    "catalogo200": 10,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 0,
+    "conflictos": 0,
+    "pos": {
+      "p50": 114.1523145,
+      "p95": 162.6452802,
+      "p99": 162.64599444
+    },
+    "catalogo": {
+      "p50": 81.9842155,
+      "p95": 152.63793839999997,
+      "p99": 160.34608848
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "reservas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ttl_reserva_correcto",
+        "regla": "rate==1",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "basal",
+    "salida": 0,
+    "vu": 20,
+    "solicitudes": 5413,
+    "rps": 17.618354682792443,
+    "ventas": 5393,
+    "reservas": null,
+    "catalogo200": null,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 0,
+    "conflictos": 0,
+    "pos": {
+      "p50": 113.222576,
+      "p95": 162.81423999999998,
+      "p99": 187.72829492
+    },
+    "catalogo": {
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "nominal",
+    "salida": 99,
+    "vu": 220,
+    "solicitudes": 77530,
+    "rps": 252.20447622535397,
+    "ventas": 5431,
+    "reservas": 18035,
+    "catalogo200": 54026,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 17,
+    "conflictos": 0,
+    "pos": {
+      "p50": 94.20198,
+      "p95": 170.42471749999999,
+      "p99": 249.73172529999997
+    },
+    "catalogo": {
+      "p50": 71.72557850000001,
+      "p95": 110.482015,
+      "p99": 143.66492575
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "reservas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ttl_reserva_correcto",
+        "regla": "rate==1",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "concurrencia",
+    "salida": 99,
+    "vu": 100,
+    "solicitudes": 2621,
+    "rps": 82.16687105672185,
+    "ventas": 945,
+    "reservas": 436,
+    "catalogo200": 1238,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 0,
+    "conflictos": 0,
+    "pos": {
+      "p50": 634.44046,
+      "p95": 1224.3243821999997,
+      "p99": 1645.0711031199999
+    },
+    "catalogo": {
+      "p50": 77.935844,
+      "p95": 157.65756714999975,
+      "p99": 211.6738309199998
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": false
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "reservas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ttl_reserva_correcto",
+        "regla": "rate==1",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "carrera",
+    "salida": 0,
+    "vu": 1,
+    "solicitudes": 107,
+    "rps": 29.989731056430585,
+    "ventas": 3,
+    "reservas": 2,
+    "catalogo200": null,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 0,
+    "conflictos": 95,
+    "pos": {
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "catalogo": {
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "sobreventas_o_descuadres",
+        "regla": "count==0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "catalogo",
+    "salida": 0,
+    "vu": 30,
+    "solicitudes": 15001,
+    "rps": 49.975492118442865,
+    "ventas": null,
+    "reservas": null,
+    "catalogo200": 15001,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 0,
+    "conflictos": 0,
+    "pos": {
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "catalogo": {
+      "p50": 90.94564,
+      "p95": 124.4048,
+      "p99": 132.016845
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "catalogo_http_200",
+        "regla": "count>=15000",
+        "cumple": true
+      },
+      {
+        "metrica": "dropped_iterations",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "escala-50",
+    "salida": 99,
+    "vu": 50,
+    "solicitudes": 17584,
+    "rps": 174.0221920807622,
+    "ventas": 511,
+    "reservas": 4284,
+    "catalogo200": 11733,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 1054,
+    "conflictos": 0,
+    "pos": {
+      "p50": 91.580262,
+      "p95": 139.824065,
+      "p99": 148.18100529999995
+    },
+    "catalogo": {
+      "p50": 67.123875,
+      "p95": 93.30298719999999,
+      "p99": 110.34779064
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "reservas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ttl_reserva_correcto",
+        "regla": "rate==1",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "escala-220",
+    "salida": 99,
+    "vu": 220,
+    "solicitudes": 62633,
+    "rps": 620.3958593639736,
+    "ventas": 438,
+    "reservas": 15441,
+    "catalogo200": 16650,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 30102,
+    "conflictos": 0,
+    "pos": {
+      "p50": 102.7267385,
+      "p95": 239.19511254999998,
+      "p99": 307.25233016999994
+    },
+    "catalogo": {
+      "p50": 69.345968,
+      "p95": 149.527339,
+      "p99": 196.14187719999995
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "reservas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ttl_reserva_correcto",
+        "regla": "rate==1",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "escala-500",
+    "salida": 99,
+    "vu": 500,
+    "solicitudes": 90691,
+    "rps": 899.0927752794845,
+    "ventas": 343,
+    "reservas": 15335,
+    "catalogo200": 18344,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 56667,
+    "conflictos": 0,
+    "pos": {
+      "p50": 138.408511,
+      "p95": 432.03249639999996,
+      "p99": 501.8546285399999
+    },
+    "catalogo": {
+      "p50": 145.597666,
+      "p95": 473.20301624999996,
+      "p99": 752.04878517
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": false
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": false
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "reservas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ttl_reserva_correcto",
+        "regla": "rate==1",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "escala-1000",
+    "salida": 99,
+    "vu": 1000,
+    "solicitudes": 108005,
+    "rps": 1069.899417140024,
+    "ventas": 281,
+    "reservas": 13543,
+    "catalogo200": 18643,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 0,
+    "inesperadas": 75536,
+    "conflictos": 0,
+    "pos": {
+      "p50": 197.23135,
+      "p95": 664.278109,
+      "p99": 831.6435174
+    },
+    "catalogo": {
+      "p50": 266.0796685,
+      "p95": 1423.433198,
+      "p99": 1742.9675366599988
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": false
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": false
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "reservas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ttl_reserva_correcto",
+        "regla": "rate==1",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  },
+  {
+    "perfil": "escala-2000",
+    "salida": 99,
+    "vu": 2000,
+    "solicitudes": 119990,
+    "rps": 1113.5691072948555,
+    "ventas": 229,
+    "reservas": 14188,
+    "catalogo200": 19230,
+    "http429": null,
+    "http5xx": 0,
+    "transporte": 4215,
+    "inesperadas": 82126,
+    "conflictos": 0,
+    "pos": {
+      "p50": 326.041587,
+      "p95": 753.6570894,
+      "p99": 937.7406175599999
+    },
+    "catalogo": {
+      "p50": 382.859737,
+      "p95": 1492.411058849999,
+      "p99": 1802.8858349500015
+    },
+    "posExitosoP95": null,
+    "catalogo200P95": null,
+    "umbrales": [
+      {
+        "metrica": "errores_http_5xx",
+        "regla": "count==0",
+        "cumple": true
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:catalogo}",
+        "regla": "rate<0.01",
+        "cumple": false
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:reserva}",
+        "regla": "rate<0.01",
+        "cumple": false
+      },
+      {
+        "metrica": "fallos_tecnicos{operacion:venta_pos}",
+        "regla": "rate<0.01",
+        "cumple": true
+      },
+      {
+        "metrica": "http_req_duration{name:catalogo}",
+        "regla": "p(95)<=400",
+        "cumple": false
+      },
+      {
+        "metrica": "http_req_duration{name:venta_pos}",
+        "regla": "p(95)<250",
+        "cumple": false
+      },
+      {
+        "metrica": "rechazos_stock{operacion:catalogo}",
+        "regla": "rate>=0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "rechazos_stock{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "reservas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:catalogo}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:reserva}",
+        "regla": "rate==0",
+        "cumple": false
+      },
+      {
+        "metrica": "respuestas_inesperadas{operacion:venta_pos}",
+        "regla": "rate==0",
+        "cumple": true
+      },
+      {
+        "metrica": "ttl_reserva_correcto",
+        "regla": "rate==1",
+        "cumple": true
+      },
+      {
+        "metrica": "ventas_confirmadas",
+        "regla": "count>0",
+        "cumple": true
+      }
+    ]
+  }
+]
