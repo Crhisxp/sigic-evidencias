@@ -31,7 +31,7 @@
         <aside class="hero-summary" aria-label="Ficha de la entrega">
           <span class="signal" aria-hidden="true"></span>
           <dl>
-            <div><dt>Versión funcional</dt><dd>v2.2 · <code>040fc89</code></dd></div>
+            <div><dt>Versión funcional y despliegue</dt><dd>v2.2 · <code>040fc89</code> → <code>958c143</code></dd></div>
             <div><dt>Ventana histórica en Azure</dt><dd>4–7 dic. 2026</dd></div>
             <div><dt>Rondas recuperadas</dt><dd>Ronda 1 / Ronda 2 / SAN-05</dd></div>
             <div><dt>Alcance</dt><dd>Demostración académica</dd></div>
@@ -47,7 +47,7 @@
         <article><h3>Comercio web</h3><p>Catálogo, reserva, pago simulado, seguimiento de pedidos y entrega a domicilio o retiro en tienda.</p></article>
         <article><h3>Centro de Gestión</h3><p>Productos, compras, inventario, conciliación y análisis de acuerdo con los permisos de cada rol.</p></article>
       </div>
-      <p class="note"><strong>Alcance de la demo.</strong> Los pagos y el QR son de demostración. Los comprobantes carecen de validez tributaria. Usa únicamente datos sintéticos. La validación externa en Azure requiere un despliegue autorizado.</p>
+      <p class="note"><strong>Alcance de la demo.</strong> Los pagos y el QR son de demostración. Los comprobantes carecen de validez tributaria. Usa únicamente datos sintéticos. La candidata académica en Azure se verificó por HTTPS, con certificado de cliente y acceso interno por rol.</p>
     </section>
 
     <section class="band" id="arquitectura" aria-labelledby="titulo-arquitectura">
@@ -60,7 +60,7 @@
         <div class="cards">
           <article><h3>Contexto</h3><p>Compradores, caja, almacén, tesorería y gerencia usan SIGIC desde dos frontends. El flujo académico simula el proveedor de pagos.</p></article>
           <article><h3>Componentes</h3><p>Los controladores llaman casos de uso. Dominio conserva las invariantes e Infraestructura implementa persistencia, pasarela y copiloto mediante adaptadores.</p></article>
-          <article><h3>Despliegue previsto</h3><p>Caddy termina HTTPS público, autentica al evaluador por certificado de cliente y conecta con la API mediante TLS. PgBouncer y PostgreSQL quedan en redes internas.</p></article>
+          <article><h3>Despliegue académico en Azure</h3><p>Caddy termina HTTPS público, autentica al evaluador por certificado de cliente y conecta con la API mediante TLS. PgBouncer y PostgreSQL quedan en redes internas.</p></article>
         </div>
         <a class="text-link" href="./evidencias/arquitectura.md">Descargar vistas C4 y notas de despliegue</a>
       </div>
